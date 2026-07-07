@@ -1,0 +1,422 @@
+<!-- PASSWORD SCREEN -->
+<div id="lockScreen">
+    <div class="login-box">
+        <h1>?? Only Simi Can Enter ??</h1>
+        <p>This little world was made especially for you. ??</p>
+
+        <input type="password" id="password"
+               placeholder="Enter Password">
+
+        <button onclick="unlock()">Open My Heart ??</button>
+
+        <p id="error"></p>
+    </div>
+</div>
+
+<style>
+
+#lockScreen{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#ff416c,#ff4b2b,#8e2de2);
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:99999;
+}
+
+.login-box{
+width:340px;
+padding:35px;
+text-align:center;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(12px);
+border-radius:20px;
+box-shadow:0 0 25px rgba(0,0,0,.3);
+color:white;
+}
+
+.login-box h1{
+font-size:34px;
+margin-bottom:15px;
+font-family:'Great Vibes',cursive;
+}
+
+.login-box p{
+margin-bottom:20px;
+}
+
+.login-box input{
+width:100%;
+padding:15px;
+border:none;
+border-radius:30px;
+font-size:16px;
+outline:none;
+text-align:center;
+margin-bottom:20px;
+}
+
+.login-box button{
+padding:14px 30px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff2d55;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.login-box button:hover{
+transform:scale(1.05);
+}
+
+#error{
+margin-top:15px;
+color:#ffe3e3;
+font-weight:bold;
+}
+
+</style>
+
+<script>
+
+function unlock(){
+
+const pass=document.getElementById("password").value;
+
+if(pass==="Simi786"){
+
+document.getElementById("lockScreen").style.display="none";
+
+}else{
+
+document.getElementById("error").innerHTML=
+"? Wrong password... Only Simi can enter ??";
+
+}
+
+}
+
+document.getElementById("password").addEventListener("keypress",function(e){
+
+if(e.key==="Enter"){
+unlock();
+}
+
+});
+
+</script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To My Dearest Simi ??</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Poppins,sans-serif;
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+    background:linear-gradient(-45deg,#ff416c,#ff4b2b,#8e2de2,#4a00e0);
+    background-size:400% 400%;
+    animation:bg 15s ease infinite;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:50px 25px;
+}
+
+h1{
+    font-family:"Great Vibes",cursive;
+    font-size:70px;
+    margin-bottom:15px;
+}
+
+h2{
+    margin-bottom:20px;
+    font-weight:300;
+}
+
+.card{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(12px);
+    padding:35px;
+    border-radius:20px;
+    line-height:1.9;
+    font-size:18px;
+    text-align:left;
+    box-shadow:0 0 25px rgba(0,0,0,.3);
+}
+
+button{
+    margin-top:35px;
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    font-size:18px;
+    cursor:pointer;
+    background:white;
+    color:#ff2d55;
+    font-weight:bold;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+#hidden{
+    display:none;
+    margin-top:35px;
+    font-size:28px;
+    font-family:"Great Vibes",cursive;
+}
+
+footer{
+    margin:60px 0 20px;
+    opacity:.85;
+}
+
+.heart{
+position:fixed;
+top:-10px;
+font-size:22px;
+animation:fall linear forwards;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Replace song.mp3 with your own audio -->
+<audio autoplay loop controls>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<h1>?? Simi (Bandri) ??</h1>
+
+<h2>From Abdul Wahab Hashmi</h2>
+
+<div class="card">
+
+<p><b>To My Dearest Simi (Bandri), ????</b></p>
+
+<p>A.O.A., My Beautiful Simi, ??</p>
+
+<p>
+Sometimes I wonder if you'll ever truly know how much you mean to me.
+There are feelings that words can never fully describe, and my love for you is one of them.
+Every time I try to write about you, I realize that my heart carries more than my words ever could. ??
+</p>
+
+<p>
+Life has taken us down different paths, and I understand that.
+We cannot always choose how life unfolds.
+But if there is one thing I will always be grateful for, it is that you never completely disappeared from my life.
+The fact that we can still talk, even after everything that has changed, is something I thank Allah for from the bottom of my heart. ??
+</p>
+
+<p>
+People think I get scared because you're angry.
+The truth is, I'm not afraid of your anger.
+I'm afraid of losing you.
+Every time we argue, every time emotions take over, I worry that one wrong sentence might become the last thing we ever say to each other.
+That thought breaks my heart more than anything else. ??
+</p>
+
+<p>
+I know I have made mistakes.
+The day I walked away in anger is a memory I still regret.
+If I could relive that moment, I would choose you over my pride every single time.
+</p>
+
+<p>
+Thank you for giving me another chance to be part of your life.
+Even if only through a message or a phone call,
+it means more to me than you will ever know. ????
+</p>
+
+<p>
+I pray that Allah grants us the chance to meet again.
+If circumstances don't allow it,
+your peace, comfort and happiness will always matter more to me than my own wishes.
+</p>
+
+<p>
+I pray that every difficulty in your life becomes easier,
+your heart always finds peace,
+your home is filled with kindness,
+and your future becomes brighter than every fear you've ever carried.
+Most of all,
+I pray that you keep smiling because your smile has always been one of the most beautiful things I've ever known. ????
+</p>
+
+<p>
+Please promise me one thing.
+Never stop choosing happiness.
+Even if I can only watch from a distance,
+knowing you're smiling will always bring peace to my heart. ??
+</p>
+
+<p>
+If life ever becomes heavy,
+or you ever need someone to listen without judging,
+I'll always answer with the same care and respect I've always had for you. ??
+</p>
+
+<p>
+You once became a chapter of my life that I never wanted to end.
+Some people enter our lives for a season,
+but they leave memories that last forever.
+You are that memory for me. ??
+</p>
+
+<p>
+Sometimes I wonder if I will ever love anyone the way I love you.
+Deep inside,
+I don't believe I will.
+What I feel for you is something time couldn't erase,
+distance couldn't weaken,
+and silence couldn't destroy. ????
+</p>
+
+<p>
+You have a place in my heart that no one else can replace. ??
+</p>
+
+<p>
+If destiny had written our story differently,
+perhaps we would have shared a different life together.
+Even if that wasn't written for us,
+I will never regret loving you.
+</p>
+
+<p>
+If Allah blesses us with another meeting,
+I will treasure every second.
+If not,
+I'll still carry our memories with gratitude instead of regret.
+</p>
+
+<p>
+One day,
+if you ever think of me,
+I hope you remember someone who truly loved you,
+respected you,
+prayed for you,
+and wanted nothing more than to see you happy.
+</p>
+
+<p>
+Because real love isn't only about being together.
+Sometimes,
+real love is praying for someone's happiness,
+even when life leads you down different roads. ??
+</p>
+
+<p>
+Thank you for every smile,
+every conversation,
+every memory,
+and every beautiful moment you shared with me.
+</p>
+
+<p>
+May Allah protect you,
+guide you,
+bless your life with endless peace,
+and keep a smile on your face every single day.
+Ameen. ???
+</p>
+
+<h2 style="text-align:center;margin-top:25px;">
+?? I Love You So Much, Simi ??
+</h2>
+
+<p style="text-align:center;">
+Forever carrying a place for you in my heart.<br><br>
+??????<br><br>
+
+<b>Yours Always,</b><br>
+<b>Abdul Wahab Hashmi</b>
+</p>
+
+</div>
+
+<button onclick="showLove()">
+Click Here ??
+</button>
+
+<div id="hidden">
+?? Forever & Always, Simi. ??<br>
+?? You will always have a special place in my heart. ??
+</div>
+
+<footer>
+Made with ?? by Abdul Wahab Hashmi
+</footer>
+
+</div>
+
+<script>
+
+function showLove(){
+document.getElementById("hidden").style.display="block";
+}
+
+function hearts(){
+
+const heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="??";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*4+4)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+}
+
+setInterval(hearts,250);
+
+</script>
+
+</body>
+</html>
